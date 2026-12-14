@@ -4,7 +4,7 @@ IdkBot — Project Context
 
 Nome: IdkBot
 Repositório: deltaguy1591-beep/IdkBot
-Visibilidade: Privado (durante o desenvolvimento)
+Visibilidade: Público
 Objetivo: Criar um bot para WhatsApp open source, modular, personalizável e fácil de instalar.
 
 O IdkBot será desenvolvido para que qualquer pessoa possa baixar o projeto pelo GitHub, configurar e executar localmente ou em um servidor.
@@ -28,7 +28,11 @@ Sistema de figurinhas
 - Personalizar metadados das figurinhas, como nome do pacote e autor.
 - Permitir campos vazios quando aplicável.
 
-Observação: figurinhas padrão do WhatsApp não reproduzem áudio. O áudio poderá ser enviado separadamente.
+- Criar figurinhas sonoras, associando um áudio opcional a cada figurinha.
+
+Observação sobre figurinhas sonoras: a documentação oficial para pacotes de figurinhas de terceiros permite um som opcional por figurinha. O áudio deve ter até 10 segundos e até 1 MB, em Opus dentro de Ogg (`.opus`) ou AAC dentro de MP4 (`.m4a`); Opus é recomendado. A compatibilidade documentada requer WhatsApp para Android 2.26.48.10 ou superior, ou WhatsApp para iOS 2.26.48.23 ou superior. Um pacote pode misturar figurinhas com e sem som, mas não pode misturar figurinhas estáticas e animadas. Utilizar apenas áudios próprios ou autorizados.
+
+Importante: o suporte documentado para pacotes de terceiros não confirma, por si só, o envio direto de figurinhas sonoras pelo Baileys. Essa integração deverá ser verificada separadamente no ADR-001 e no spike, quando autorizados.
 
 Downloads e conversões
 
